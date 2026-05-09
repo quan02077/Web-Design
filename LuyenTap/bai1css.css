@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0; /* Đảm bảo sát rạt mép màn hình */
+    padding: 0;
+}
+
+.menu-full {
+    width: 100%;
+    background-color: #fafafa; /* Đổ màu nền xám nhạt ở đây */
+    border-bottom: 1px solid #eee; /* Thêm đường kẻ dưới cho giống mẫu Baya */
+}
+
+.container {
+    width: 100%;    
+    margin: 0;    
+    padding: 0 15px;
+}
+
+/* Thêm xíu nền cho nguyên thanh menu giống Baya */
+.menu{
+    float: right;
+}
+.menu ul {
+    background-color: #f8f9fa; 
+    padding: 5px 0; /* Cho thanh menu cao lên một chút */
+}
+
+/* CỘT CỜ */
+.cap1 {
+    position: relative;
+    list-style: none;
+    display: inline-block; /* Cách làm cực thông minh của anh */
+    
+    /* Làm đẹp ở đây: */
+    padding: 15px 20px; /* Thêm không gian BÊN TRONG để cục hover bự ra, dễ bấm */
+    margin-right: 15px; /* Thêm không gian BÊN NGOÀI để các chữ cách xa nhau ra */
+    cursor: pointer; /* Đưa chuột vào thành hình bàn tay */
+    font-weight: bold;
+    color: #cc404c; /* Màu đỏ đô đặc trưng của web mẫu */
+    transition: color 0.3s;
+}
+
+.cap1:hover {
+    color: #a32a35; /* Hover chữ đậm lên xíu */
+}
+
+/* LÁ CỜ */
+.cap2 {
+    position: absolute;
+    display: none;
+    list-style: none;
+    
+    /* Làm đẹp ở đây: */
+    top: 100%; /* Cho rớt ngay dưới mép */
+    left: 0;
+    width: 220px; /* BẮT BUỘC: Cho cái hộp rộng ra để chữ không bị nhồi nhét */
+    background-color: white; /* Thêm nền trắng che chữ ở dưới */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Đổ bóng cho nó nổi khối lên */
+    border: 1px solid #eee; /* Viền mờ mờ */
+    z-index: 10; /* Đảm bảo menu thả xuống luôn nằm trên cùng */
+}
+
+.cap1:hover .cap2 {
+    display: block;
+}
+
+/* TRANG TRÍ CÁC MỤC BÊN TRONG MENU CON */
+.cap2 li {
+    padding: 12px 15px; /* Canh lề cho từng dòng chữ */
+    border-bottom: 1px solid #f1f1f1; /* Kẻ gạch ngang chia các dòng */
+    color: #333;
+    font-weight: normal; /* Trả về chữ thường không in đậm */
+    transition: all 0.3s;
+}
+
+/* Hiệu ứng nền và chữ khi hover vào các dòng con */
+.cap2 li:hover {
+    background-color: #f9f9f9; /* Nền xám nhạt */
+    color: #cc404c; /* Đổi chữ thành đỏ */
+    padding-left: 20px; /* Hiệu ứng xịn: Chữ tự động thụt vào 1 xíu khi đưa chuột tới */
+}

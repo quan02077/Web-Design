@@ -1,0 +1,20 @@
+﻿body {
+}
+.theCha{
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 6px 20px 0 rgb(0, 0, 0);
+}
+.theXanh{
+    background-color: green;
+    color: white;
+    font-size: 40px;
+    padding: 50px;
+}
+.theTrang{
+    background-color: white;
+    color: black;
+    font-size: 18px;
+    padding: 20px;
+}
+

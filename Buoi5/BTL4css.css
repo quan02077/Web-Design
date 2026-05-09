@@ -1,0 +1,75 @@
+﻿body {
+}
+.khung{
+    width: 1200px;
+}
+.dong1{
+    background-color: #C41846;
+    display: flex;
+}
+.cot1{
+    width: 150px;
+    padding: 30px;
+}
+.cot1 img{
+    width: 50%;
+    height: 50px;
+}
+.cot2{
+    width: 750px;
+    padding: 30px;
+    color: white;
+}
+.cot2 img{
+    width: 20px;
+    height: 20px;
+}
+.cot2 input{
+    width: 400px;
+}
+.cot3{
+    width: 300px;
+    padding: 30px;
+    color: white;
+}
+.cot3 img{
+    width: 20px;
+    height: 20px;
+}
+.cot3 table{
+    width: 300px;
+}
+.abc{
+    margin-top: 10px;
+}
+.dong2{
+    background-color: #E0DDD1;
+    text-align: right;
+    color: #DE502C;
+    font-weight: bold;
+}
+.cot13{
+    width: 200px;
+}
+.cot13 p {
+    font-size: 20px;
+}
+.cot13 ul {
+list-style: none;
+padding: 0;
+margin: 0;
+color: #FFF;
+}
+.cot13 ul li {
+line-height: 25px;
+border-bottom: 1px solid #FFF;
+}
+.cot13 ul li a {
+text-decoration: none;
+color: gray;
+padding: 0 20px;
+}
+.cot13 ul li a:hover {
+font-weight: bold;
+background-color: #900;
+}

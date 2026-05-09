@@ -1,0 +1,13 @@
+﻿body {
+}
+.dinhdang{
+    border: 2px solid gray;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 30px;
+    padding: 50px;
+    width: 500px;
+}
+.dinhdang:hover{
+    box-shadow: 0 0 5px #0000FF;
+}
