@@ -1,0 +1,428 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tất cả sản phẩm - Basau</title>
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!--bootstrap-->
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="stylesMain.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+
+<body>
+    <div class="container-fluid p-0 d-flex flex-column">
+
+
+
+        <div id="main-header">
+            <div class="rowHeader bg-light py-1 border-bottom">
+                <div class="container-fluid px-4 d-flex justify-content-end align-items-center gap-4">
+                    <div class="tienich">
+                        <a href="admin.html" class="text-secondary text-decoration-none" id="QL_btn"><img
+                                src="hinhAnh/quanlyIcon.png" width="16" class="me-1 opacity-75">Quản lý sản phẩm</a>
+                    </div>
+                    <div class="tienich">
+                        <a href="cart.html" class="text-secondary text-decoration-none"><img src="hinhAnh/cartIcon.png"
+                                width="16" class="me-1 opacity-75">Giỏ hàng</a>
+                    </div>
+                    <div class="tienich">
+                        <a href="favourite.html" class="text-secondary text-decoration-none">♡ Yêu thích</a>
+                    </div>
+                    <div class="tienich">
+                        <a href="login.html" class="text-secondary text-decoration-none" id="userAccountLink">
+                            <img src="hinhAnh/userHomeIcon.png" id="userIconImg" width="16" class="me-1 opacity-75">
+                            <span id="userAccountText">Đăng nhập</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid rowMenu bg-white sticky-top shadow-sm py-3">
+                <div class="container d-flex align-items-center justify-content-between">
+
+                    <div class="logo d-flex justify-content-start" style="flex: 1;">
+                        <a href="homePage.html"><img src="hinhAnh/logo.jpg" alt="Logo" id="logoHome"
+                                style="height: 100px; width: 200px;"></a>
+                    </div>
+
+                    <nav class="menu d-none d-lg-flex justify-content-center mt-4" id="nav-menu" style="flex: 2;">
+
+                        <div class="dropdown position-static">
+                            <a href="catalog.html" class="text-dark text-decoration-none menu-link dropdown-toggle"
+                                data-bs-toggle="dropdown" aria-expanded="false">SẢN PHẨM</a>
+                            <div class="dropdown-menu mega-menu p-3 border-0 rounded-0">
+                                <div class="container image-grid text-center">
+                                    <a href="catalog_nam.html" class="dropdown-item text-decoration-none text-white">
+                                        <div class="mega-item"><img src="hinhAnh/forMen.png" class="img-fluid mb-2">
+                                            <p>CHO NAM</p>
+                                        </div>
+                                    </a>
+                                    <a href="catalog_nu.html" class="dropdown-item text-decoration-none text-white">
+                                        <div class="mega-item"><img src="hinhAnh/forWoman.png" class="img-fluid mb-2">
+                                            <p>CHO NỮ</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dropdown position-static">
+                            <a href="catalog_nam.html" class="text-dark text-decoration-none menu-link dropdown-toggle"
+                                data-bs-toggle="dropdown" aria-expanded="false">NAM</a>
+                            <div class="dropdown-menu mega-menu p-3 text-start border-0 rounded-0">
+                                <div class="container text-columns">
+                                    <div class="column">
+                                        <h3>NỔI BẬT</h3>
+                                        <a class="dropdown-item" href="catalog_bestseller.html">Best Seller</a>
+                                        <a class="dropdown-item" href="catalog_new.html">New Arrival</a>
+                                        <a class="dropdown-item" href="flashSale.html">Sale off</a>
+                                    </div>
+                                    <div class="column dashed-border">
+                                        <h3>GIÀY NAM</h3>
+                                        <p class="sub-heading">Dòng sản phẩm</p>
+                                        <a class="dropdown-item" href="catalog_sneakers.html">Sneakers</a>
+                                        <a class="dropdown-item" href="catalog_running.html">Giày chạy bộ</a>
+                                        <a class="dropdown-item" href="catalog_classic.html">Giày cổ điển</a>
+                                        <a class="dropdown-item" href="catalog_dep.html">Dép</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dropdown position-static">
+                            <a href="catalog_nu.html" class="text-dark text-decoration-none menu-link dropdown-toggle"
+                                data-bs-toggle="dropdown" aria-expanded="false">NỮ</a>
+                            <div class="dropdown-menu mega-menu p-3 text-start border-0 rounded-0">
+                                <div class="container text-columns">
+                                    <div class="column">
+                                        <h3>NỔI BẬT</h3>
+                                        <a class="dropdown-item" href="catalog_bestseller.html">Best Seller</a>
+                                        <a class="dropdown-item" href="catalog_new.html">New Arrival</a>
+                                        <a class="dropdown-item" href="flashSale.html">Sale off</a>
+                                    </div>
+                                    <div class="column dashed-border">
+                                        <h3>GIÀY NỮ</h3>
+                                        <p class="sub-heading">Dòng sản phẩm</p>
+                                        <a class="dropdown-item" href="catalog_sneakers.html">Sneakers</a>
+                                        <a class="dropdown-item" href="catalog_running.html">Giày chạy bộ</a>
+                                        <a class="dropdown-item" href="catalog_classic.html">Giày cổ điển</a>
+                                        <a class="dropdown-item" href="catalog_dep.html">Dép</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="flashSale.html" class="text-dark text-decoration-none menu-link">SALE
+                            OFF</a>
+                    </nav>
+
+                    <div class="searchBar d-none d-lg-flex mt-4" style="flex: 1; justify-content: flex-end;">
+                        <input type="text" class="form-control rounded-pill custom-search"
+                            placeholder="Tìm kiếm sản phẩm..." onkeypress="performSearch(event)">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    <div class="container-fluid px-4 px-md-5 mt-4 pb-5">
+
+        <div class="breadcrumb-bar mb-3">
+            <a href="homePage.html">Trang chủ</a> &nbsp;/&nbsp;
+            <span id="breadcrumbCurrent">Tất cả thương hiệu</span>
+        </div>
+
+        <div class="d-flex align-items-baseline gap-3 mb-3">
+            <h1 class="catalog-title mb-0" id="pageTitle">Tất cả sản phẩm</h1>
+            <span class="result-count" id="resultCount">(10 sản phẩm)</span>
+        </div>
+
+        <div class="brand-tabs" id="brandTabs">
+            <a href="catalog.html" class="brand-tab active" data-brand="all">Tất cả</a>
+            <a href="nike_product.html" class="brand-tab" data-brand="Nike">Nike</a>
+            <a href="adidas_product.html" class="brand-tab" data-brand="Adidas">Adidas</a>
+            <a href="newbalance_product.html" class="brand-tab" data-brand="New Balance">New Balance</a>
+            <a href="onitsuka_product.html" class="brand-tab" data-brand="Onitsuka Tiger">Onitsuka Tiger</a>
+            <a href="puma_product.html" class="brand-tab" data-brand="Puma">Puma</a>
+            <a href="birkenstock_product.html" class="brand-tab" data-brand="Birkenstock">Birkenstock</a>
+            <a href="converse_product.html" class="brand-tab" data-brand="Converse">Converse</a>
+        </div>
+
+        <div class="row g-4 mt-2">
+
+            <div class="col-lg-3">
+                <div class="filter-sidebar">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span style="font-size:16px; font-weight:700;">BỘ LỌC</span>
+                        <button class="clear-btn">Xóa tất cả</button>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-title">Giới tính</h4>
+                        <div class="filter-options">
+                            <label class="filter-check"><input type="checkbox" value="Nam">
+                                <span>Nam</span></label>
+                            <label class="filter-check"><input type="checkbox" value="Nữ">
+                                <span>Nữ</span></label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-title">Loại giày</h4>
+                        <div class="filter-options">
+                            <label class="filter-check"><input type="checkbox" value="Sneakers">
+                                <span>Sneakers</span></label>
+                            <label class="filter-check"><input type="checkbox" value="Running"> <span>Giày chạy
+                                    bộ</span></label>
+                            <label class="filter-check"><input type="checkbox" value="Classic"> <span>Giày cổ
+                                    điển</span></label>
+                            <label class="filter-check"><input type="checkbox" value="Dép">
+                                <span>Dép</span></label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-title">Trạng thái</h4>
+                        <div class="filter-options">
+                            <label class="filter-check"><input type="checkbox" value="Best Seller"> <span>Best
+                                    Seller</span></label>
+                            <label class="filter-check"><input type="checkbox" value="New Arrival"> <span>New
+                                    Arrival</span></label>
+                            <label class="filter-check"><input type="checkbox" value="Sale Off"> <span>Sale
+                                    Off</span></label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-title">Khoảng giá</h4>
+                        <div class="filter-options">
+                            <label class="filter-check"><input type="checkbox" value="under2m"> <span>Dưới
+                                    2.000.000₫</span></label>
+                            <label class="filter-check"><input type="checkbox" value="2m-4m">
+                                <span>2.000.000₫ - 4.000.000₫</span></label>
+                            <label class="filter-check"><input type="checkbox" value="over4m">
+                                <span>Trên 4.000.000₫</span></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <div class="sort-bar d-flex justify-content-end mb-4">
+                    <select class="sort-select" id="sortSelect">
+                        <option value="featured">Sắp xếp: Mặc định</option>
+                        <option value="price-asc">Giá: Thấp đến Cao</option>
+                        <option value="price-desc">Giá: Cao đến Thấp</option>
+                    </select>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNam/pega42.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Nike Pegasus 42</h5>
+                            <p class="text-secondary small mb-1">Running - Nam</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">3.890.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNam/airMaxPlus.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Nike Air Max Plus</h5>
+                            <p class="text-secondary small mb-1">Sneakers - Nam</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.169.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNu/adi3-w.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Adidas Samba Grey</h5>
+                            <p class="text-secondary small mb-1">Classic - Nữ</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">3.200.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNu/pm2-w.jpg" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Puma Suede Classic</h5>
+                            <p class="text-secondary small mb-1">Classic - Nữ</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.200.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNam/arizona.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Birkenstock Arizona</h5>
+                            <p class="text-secondary small mb-1">Dép - Nam</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">3.390.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNu/af1-w.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Nike Air Force 1 '07</h5>
+                            <p class="text-secondary small mb-1">Classic - Nữ</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.499.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNam/adi1.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Adidas Superstar Men</h5>
+                            <p class="text-secondary small mb-1">Sneakers - Nam</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.600.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNam/pm3.jpg" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Puma RS-X Triple Black</h5>
+                            <p class="text-secondary small mb-1">Sneakers - Nam</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.800.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNam/killshot2.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Nike Killshot 2</h5>
+                            <p class="text-secondary small mb-1">Classic - Nam</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.779.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="productDetail.html" class="text-decoration-none text-dark catalog-card-link">
+                        <div class="product-card border p-3 rounded shadow-sm text-center"
+                            style="height: 100%; transition: all 0.3s ease;">
+                            <div
+                                style="height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden; margin-bottom: 15px;">
+                                <img src="hinhAnh/giayNu/otSerrano.png" class="img-fluid"
+                                    style="max-height: 100%; object-fit: contain;">
+                            </div>
+                            <h5 class="fw-bold text-truncate" style="font-size: 16px;">Onitsuka Tiger Serrano</h5>
+                            <p class="text-secondary small mb-1">Sneakers - Nữ</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger fw-bold fs-5">2.945.000 đ</span>
+                                <span class="badge bg-dark">Xem chi tiết</span>
+                            </div>
+                        </div>
+                    </a>
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="footer container-fluid bg-secondary text-white py-4 mt-auto text-center">
+            <a href="homePage.html" class="footer-logo-link text-decoration-none">
+                <h1 class="oswald-font fw-bold mb-2 footer-logo-text">BASAU.</h1>
+            </a>
+            <p class="small mb-0" style="cursor: default; opacity: 0.8;">&copy; 2026 BASAU SNEAKERS. All rights reserved.</p>
+        </div>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+
+<script src="main.js"></script>
+</body>
+
+</html>
+

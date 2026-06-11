@@ -1,0 +1,99 @@
+function XuatThongTin() {
+    const hoTen =
+        document.getElementById("hoTen").value.trim();
+
+    const email =
+        document.getElementById("email").value.trim();
+
+    const dienThoai =
+        document.getElementById("dienThoai").value.trim();
+
+    const agree =
+        document.getElementById("agree").checked;
+
+    const serviceElement =
+        document.querySelector(
+            'input[name="service"]:checked'
+        );
+
+    const extraElements =
+        document.querySelectorAll(
+            'input[name="extras"]:checked'
+        );
+
+    const extras = [];
+
+    extraElements.forEach(function (item) {
+        extras.push(item.value);
+    });
+
+    const error =
+        document.getElementById("error");
+
+    if (
+        hoTen === "" ||
+        email === "" ||
+        dienThoai === ""
+    ) {
+        error.innerHTML =
+            "Vui lòng nhập đầy đủ thông tin";
+
+        return;
+    }
+
+    if (serviceElement === null) {
+        error.innerHTML =
+            "Vui lòng chọn gói dịch vụ";
+
+        return;
+    }
+
+    if (!agree) {
+        error.innerHTML =
+            "Bạn chưa đồng ý điều khoản";
+
+        return;
+    }
+
+    if (!KiemTraEmail(email)) {
+        error.innerHTML =
+            "Email không đúng định dạng";
+
+        return;
+    }
+
+    if (!KiemTraSoDienThoai(dienThoai)) {
+        error.innerHTML =
+            "Số điện thoại không hợp lệ";
+
+        return;
+    }
+
+    error.innerHTML = "";
+
+    const service = serviceElement.value;
+
+    document.getElementById("outHoTen").innerHTML =
+        hoTen;
+
+    document.getElementById("outService").innerHTML =
+        service;
+
+    document.getElementById("outExtras").innerHTML =
+        extras.length > 0
+            ? extras.join(", ")
+            : "Không có";
+}
+
+function KiemTraEmail(email) {
+    const regex =
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    return regex.test(email);
+}
+
+function KiemTraSoDienThoai(phone) {
+    const regex = /^[0-9]{9,11}$/;
+
+    return regex.test(phone);
+}

@@ -1,0 +1,95 @@
+/* dùng để chỉnh cài đặt chung */
+body {
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* dùng để chỉnh header và banner */
+.logo-img {
+    width: 180px;
+    height: auto;
+}
+
+.header-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 50px;
+    color: black;
+}
+
+.loginBanner {
+    height: 250px;
+    overflow: hidden;
+}
+
+.title {
+    left: 10%;
+}
+
+.banner-text {
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.65);
+}
+
+/* dùng để chỉnh form và switch */
+.input-group-text {
+    border-right: none;
+    background-color: transparent;
+}
+
+.form-control,
+.form-select {
+    border-left: none;
+    box-shadow: none !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input_group:hover .input-group-text,
+.input_group:hover .form-control,
+.input_group:hover .form-select {
+    border-color: #000 !important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08) !important;
+}
+
+.btn-dark {
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-dark:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.form-check {
+    padding-left: 2.8em;
+}
+
+.form-check-input.custom-switch:checked {
+    background-color: #000;
+    border-color: #000;
+}
+
+.form-check-input.custom-switch:focus {
+    box-shadow: none;
+    border-color: #000;
+}
+
+/* dùng để chỉnh responsive */
+@media (max-width: 768px) {
+    .banner-text {
+        font-size: 40px;
+    }
+
+    .header-title {
+        font-size: 30px;
+    }
+
+    .logo-img {
+        width: 140px;
+    }
+
+    .title {
+        left: 5%;
+    }
+}

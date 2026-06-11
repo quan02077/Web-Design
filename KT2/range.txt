@@ -1,0 +1,16 @@
+<label for="range4" class="form-label">Example range</label>
+<input type="range" class="form-range" min="0" max="100" value="50" id="range4">
+<output for="range4" id="rangeValue" aria-hidden="true"></output>
+
+<script>
+  // This is an example script, please modify as needed
+  const rangeInput = document.getElementById('range4');
+  const rangeOutput = document.getElementById('rangeValue');
+
+  // Set initial value
+  rangeOutput.textContent = rangeInput.value;
+
+  rangeInput.addEventListener('input', function() {
+    rangeOutput.textContent = this.value;
+  });
+</script>

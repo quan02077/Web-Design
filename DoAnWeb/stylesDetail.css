@@ -1,0 +1,57 @@
+body {
+    font-family: 'Josefin Sans', sans-serif;
+    background-color: #fcfcfc;
+}
+
+.oswald-font {
+    font-family: "Oswald", sans-serif;
+}
+
+/* dùng để chỉnh ảnh chính */
+.main-img-container {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* dùng để chỉnh chọn size */
+.size-btn {
+    border: 1px solid #e5e5e5;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.size-btn:hover,
+.size-btn.active-size {
+    border-color: #000;
+    background-color: #fff;
+    color: #000;
+    box-shadow: inset 0 0 0 1px #000;
+}
+
+/* dùng để chỉnh hiệu ứng zoom */
+.related-card:hover img {
+    transform: scale(1.03);
+}
+
+/* dùng để chỉnh logo footer */
+.footer-logo-link {
+    display: inline-block;
+    transition: transform 0.25s ease;
+    text-decoration: none;
+}
+
+.footer-logo-text {
+    color: white;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    transition: color 0.25s ease, transform 0.25s ease;
+    cursor: pointer;
+}
+
+.footer-logo-link:hover .footer-logo-text {
+    color: #ff416c;
+    transform: scale(1.04);
+}
+

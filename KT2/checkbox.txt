@@ -1,0 +1,9 @@
+const ds = document.querySelectorAll(
+    'input[name="tênName"]:checked'
+);
+
+const mang = [];
+
+ds.forEach(function (item) {
+    mang.push(item.value);
+});

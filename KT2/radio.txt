@@ -1,0 +1,3 @@
+document.querySelector(
+    'input[name="tênName"]:checked'
+).value;

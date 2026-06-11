@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!--bootstrap-->
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="stylesLogin.css">
+</head>
+
+<body>
+    <header class="border-bottom py-3">
+        <div class="container d-flex justify-content-center align-items-center">
+            <a href="homePage.html"><img src="hinhAnh/logo.jpg" alt="thuongHieu" class="logo-img me-4"></a>
+            <h1 class="header-title mb-0">What's up!</h1>
+        </div>
+    </header>
+
+    <div class="loginBanner position-relative">
+        <img src="hinhAnh/loginBanner.jpg" alt="loginBanner" class="w-100 h-100 object-fit-cover">
+        <div class="title position-absolute top-50 translate-middle-y">
+            <h1 id="pageTitle" class="banner-text">Đăng ký</h1>
+        </div>
+    </div>
+
+    <div class="container mt-5 mb-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-5">
+                <form id="registerForm">
+                    <div class="input-group mb-3 input_group">
+                        <span class="input-group-text bg-white"><img src="hinhAnh/email.png" width="25"></span>
+                        <input type="email" class="form-control" id="registerEmail" placeholder="Nhập email">
+                    </div>
+                    <div class="input-group mb-3 input_group">
+                        <span class="input-group-text bg-white"><img src="hinhAnh/userIcon.png" width="25"></span>
+                        <input type="text" class="form-control" id="registerUsername" placeholder="Nhập username">
+                    </div>
+                    <div class="input-group mb-3 input_group">
+                        <span class="input-group-text bg-white"><img src="hinhAnh/passwordIcon.png" width="25"></span>
+                        <input type="password" class="form-control password-field" id="registerPassword"
+                            placeholder="Mật khẩu">
+                    </div>
+                    <div class="input-group mb-3 input_group">
+                        <span class="input-group-text bg-white"><img src="hinhAnh/comfirmPassword.png"
+                                width="25"></span>
+                        <input type="password" class="form-control password-field" id="registerConfirmPassword"
+                            placeholder="Xác nhận mật khẩu">
+                    </div>
+
+                    <div class="input-group mb-3 input_group">
+                        <span class="input-group-text bg-white">KV</span>
+                        <select class="form-select" id="registerArea">
+                            <option value="">Chọn khu vực</option>
+                            <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+                            <option value="Hà Nội">Hà Nội</option>
+                            <option value="Đà Nẵng">Đà Nẵng</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group mb-3 input_group">
+                        <span class="input-group-text bg-white"><img src="hinhAnh/roleIcon.png" width="25"></span>
+                        <select class="form-select" id="registerRole">
+                            <option value="">Chọn vai trò</option>
+                            <option value="Khách hàng">Khách hàng</option>
+                            <option value="Nhân viên">Nhân viên</option>
+                        </select>
+                    </div>
+
+                    <div class="border rounded-3 p-3 mb-3">
+                        <p class="fw-bold mb-2">Giới tính</p>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="registerGender" id="genderMale"
+                                value="Nam" checked>
+                            <label class="form-check-label" for="genderMale">Nam</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="registerGender" id="genderFemale"
+                                value="Nữ">
+                            <label class="form-check-label" for="genderFemale">Nữ</label>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-dark w-100 fw-bold py-2 fs-5" onclick="doRegister()">Đăng
+                        ký</button>
+                    <div id="registerResult" class="alert alert-success mt-3 d-none">
+                    </div>
+                    <div class="text-end mt-3">
+                        <a href="login.html" class="text-dark text-decoration-none fw-medium">Quay lại đăng nhập</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

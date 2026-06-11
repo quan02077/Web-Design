@@ -1,0 +1,510 @@
+```html
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bài 1 - Biểu mẫu gửi hàng</title>
+
+    <!-- Chỉ sử dụng Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+
+        fieldset {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        legend {
+            float: none;
+            width: auto;
+            padding: 0 10px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #666;
+        }
+
+        #error {
+            min-height: 30px;
+        }
+
+        #resultBox {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-8">
+
+                <form id="F1" class="bg-white p-4 rounded shadow">
+                    <h2 class="mb-4">
+                        Biểu mẫu gửi hàng
+                    </h2>
+
+                    <!-- NGƯỜI GỬI -->
+                    <fieldset>
+                        <legend>THÔNG TIN NGƯỜI GỬI</legend>
+
+                        <div class="mb-3">
+                            <label for="senderName" class="form-label">
+                                Họ tên *
+                            </label>
+
+                            <input type="text" id="senderName" class="form-control" placeholder="Nhập tên của bạn">
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="senderEmail" class="form-label">
+                                    Email *
+                                </label>
+
+                                <input type="email" id="senderEmail" class="form-control" placeholder="Nhập email">
+                            </div>
+
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="senderPhone" class="form-label">
+                                    Điện thoại *
+                                </label>
+
+                                <input type="tel" id="senderPhone" class="form-control"
+                                    placeholder="Nhập số điện thoại">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- NGƯỜI NHẬN -->
+                    <fieldset>
+                        <legend>THÔNG TIN NGƯỜI NHẬN</legend>
+
+                        <div class="mb-3">
+                            <label for="receiverName" class="form-label">
+                                Họ tên người nhận *
+                            </label>
+
+                            <input type="text" id="receiverName" class="form-control" placeholder="Nhập tên người nhận">
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="receiverPhone" class="form-label">
+                                    Điện thoại *
+                                </label>
+
+                                <input type="tel" id="receiverPhone" class="form-control"
+                                    placeholder="Nhập số điện thoại">
+                            </div>
+
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="street" class="form-label">
+                                    Số nhà và đường
+                                </label>
+
+                                <input type="text" id="street" class="form-control" placeholder="Nhập số nhà và đường">
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="province" class="form-label">
+                                    Tỉnh/Thành phố *
+                                </label>
+
+                                <select id="province" class="form-select">
+                                    <option value="">
+                                        -- Chọn Tỉnh/TP --
+                                    </option>
+
+                                    <option value="TP. Hồ Chí Minh">
+                                        TP. Hồ Chí Minh
+                                    </option>
+
+                                    <option value="Hà Nội">
+                                        Hà Nội
+                                    </option>
+
+                                    <option value="Đà Nẵng">
+                                        Đà Nẵng
+                                    </option>
+                                </select>
+                            </div>
+
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="district" class="form-label">
+                                    Quận/Huyện *
+                                </label>
+
+                                <select id="district" class="form-select">
+                                    <option value="">
+                                        -- Chọn Quận/Huyện --
+                                    </option>
+
+                                    <option value="Quận Tân Phú">
+                                        Quận Tân Phú
+                                    </option>
+
+                                    <option value="Quận 1">
+                                        Quận 1
+                                    </option>
+
+                                    <option value="Quận 3">
+                                        Quận 3
+                                    </option>
+                                </select>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- GÓI DỊCH VỤ -->
+                    <fieldset>
+                        <legend>GÓI DỊCH VỤ</legend>
+
+                        <div class="d-flex flex-wrap gap-4">
+                            <div class="form-check">
+                                <input type="radio" id="standard" name="service" value="Tiêu chuẩn"
+                                    class="form-check-input" checked>
+
+                                <label for="standard" class="form-check-label">
+                                    Tiêu chuẩn
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="radio" id="fast" name="service" value="Hỏa tốc" class="form-check-input">
+
+                                <label for="fast" class="form-check-label">
+                                    Hỏa tốc
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="radio" id="saving" name="service" value="Tiết kiệm"
+                                    class="form-check-input">
+
+                                <label for="saving" class="form-check-label">
+                                    Tiết kiệm
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- TÙY CHỌN -->
+                    <fieldset>
+                        <legend>TÙY CHỌN THÊM</legend>
+
+                        <div class="row">
+                            <div class="col-6 col-md-3">
+                                <div class="form-check">
+                                    <input type="checkbox" id="fragile" name="extras" value="Hàng dễ vỡ"
+                                        class="form-check-input">
+
+                                    <label for="fragile" class="form-check-label">
+                                        Hàng dễ vỡ
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <div class="form-check">
+                                    <input type="checkbox" id="cod" name="extras" value="Thu hộ COD"
+                                        class="form-check-input">
+
+                                    <label for="cod" class="form-check-label">
+                                        Thu hộ COD
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <div class="form-check">
+                                    <input type="checkbox" id="insurance" name="extras" value="Bảo hiểm"
+                                        class="form-check-input">
+
+                                    <label for="insurance" class="form-check-label">
+                                        Bảo hiểm
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <div class="form-check">
+                                    <input type="checkbox" id="weekend" name="extras" value="Giao cuối tuần"
+                                        class="form-check-input">
+
+                                    <label for="weekend" class="form-check-label">
+                                        Giao cuối tuần
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- THANH TOÁN -->
+                    <fieldset>
+                        <legend>THANH TOÁN</legend>
+
+                        <div class="d-flex gap-4">
+                            <div class="form-check">
+                                <input type="radio" id="senderPay" name="payment" value="Người gửi trả"
+                                    class="form-check-input" checked>
+
+                                <label for="senderPay" class="form-check-label">
+                                    Người gửi trả
+                                </label>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="radio" id="receiverPay" name="payment" value="Người nhận trả"
+                                    class="form-check-input">
+
+                                <label for="receiverPay" class="form-check-label">
+                                    Người nhận trả
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- GHI CHÚ -->
+                    <fieldset>
+                        <legend>GHI CHÚ</legend>
+
+                        <textarea id="note" class="form-control" rows="4" placeholder="Nhập ghi chú"></textarea>
+                    </fieldset>
+
+                    <div class="form-check mb-3">
+                        <input type="checkbox" id="agree" class="form-check-input">
+
+                        <label for="agree" class="form-check-label">
+                            Tôi đồng ý với điều khoản dịch vụ *
+                        </label>
+                    </div>
+
+                    <div id="error" class="text-danger mb-3"></div>
+
+                    <div class="d-flex justify-content-end gap-2">
+                        <button type="reset" class="btn btn-secondary" onclick="LamLai()">
+                            Làm lại
+                        </button>
+
+                        <button type="button" class="btn btn-danger" onclick="XuatThongTin()">
+                            Gửi thông tin
+                        </button>
+                    </div>
+                </form>
+
+                <!-- KẾT QUẢ -->
+                <div id="resultBox" class="bg-white p-4 rounded shadow mt-4">
+                    <h2 class="text-center text-danger mb-4">
+                        THÔNG TIN BẠN VỪA NHẬP
+                    </h2>
+
+                    <div class="border rounded p-3 mb-3">
+                        <h4 class="text-danger">
+                            THÔNG TIN NGƯỜI GỬI
+                        </h4>
+
+                        <p>
+                            <strong>Họ tên:</strong>
+                            <span id="outSenderName"></span>
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            <span id="outSenderEmail"></span>
+                        </p>
+
+                        <p>
+                            <strong>Điện thoại:</strong>
+                            <span id="outSenderPhone"></span>
+                        </p>
+                    </div>
+
+                    <div class="border rounded p-3">
+                        <h4 class="text-danger">
+                            THÔNG TIN NGƯỜI NHẬN
+                        </h4>
+
+                        <p>
+                            <strong>Họ tên:</strong>
+                            <span id="outReceiverName"></span>
+                        </p>
+
+                        <p>
+                            <strong>Điện thoại:</strong>
+                            <span id="outReceiverPhone"></span>
+                        </p>
+
+                        <p>
+                            <strong>Địa chỉ:</strong>
+                            <span id="outAddress"></span>
+                        </p>
+
+                        <p>
+                            <strong>Gói dịch vụ:</strong>
+                            <span id="outService"></span>
+                        </p>
+
+                        <p>
+                            <strong>Tùy chọn thêm:</strong>
+                            <span id="outExtras"></span>
+                        </p>
+
+                        <p>
+                            <strong>Thanh toán:</strong>
+                            <span id="outPayment"></span>
+                        </p>
+
+                        <p>
+                            <strong>Ghi chú:</strong>
+                            <span id="outNote"></span>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript thuần -->
+    <script>
+        function XuatThongTin() {
+            const senderName =
+                document.getElementById("senderName").value.trim();
+
+            const senderEmail =
+                document.getElementById("senderEmail").value.trim();
+
+            const senderPhone =
+                document.getElementById("senderPhone").value.trim();
+
+            const receiverName =
+                document.getElementById("receiverName").value.trim();
+
+            const receiverPhone =
+                document.getElementById("receiverPhone").value.trim();
+
+            const street =
+                document.getElementById("street").value.trim();
+
+            const province =
+                document.getElementById("province").value;
+
+            const district =
+                document.getElementById("district").value;
+
+            const note =
+                document.getElementById("note").value.trim();
+
+            const agree =
+                document.getElementById("agree").checked;
+
+            const error =
+                document.getElementById("error");
+
+            if (
+                senderName === "" ||
+                senderEmail === "" ||
+                senderPhone === "" ||
+                receiverName === "" ||
+                receiverPhone === "" ||
+                province === "" ||
+                district === ""
+            ) {
+                error.innerHTML =
+                    "Vui lòng nhập đầy đủ thông tin bắt buộc.";
+
+                return;
+            }
+
+            if (!agree) {
+                error.innerHTML =
+                    "Bạn chưa đồng ý với điều khoản dịch vụ.";
+
+                return;
+            }
+
+            error.innerHTML = "";
+
+            const service =
+                document.querySelector(
+                    'input[name="service"]:checked'
+                ).value;
+
+            const payment =
+                document.querySelector(
+                    'input[name="payment"]:checked'
+                ).value;
+
+            const selectedExtras =
+                document.querySelectorAll(
+                    'input[name="extras"]:checked'
+                );
+
+            const extras = [];
+
+            selectedExtras.forEach(function (item) {
+                extras.push(item.value);
+            });
+
+            const address =
+                street + ", " + district + ", " + province;
+
+            document.getElementById("outSenderName").innerHTML =
+                senderName;
+
+            document.getElementById("outSenderEmail").innerHTML =
+                senderEmail;
+
+            document.getElementById("outSenderPhone").innerHTML =
+                senderPhone;
+
+            document.getElementById("outReceiverName").innerHTML =
+                receiverName;
+
+            document.getElementById("outReceiverPhone").innerHTML =
+                receiverPhone;
+
+            document.getElementById("outAddress").innerHTML =
+                address;
+
+            document.getElementById("outService").innerHTML =
+                service;
+
+            document.getElementById("outExtras").innerHTML =
+                extras.length > 0
+                    ? extras.join(", ")
+                    : "Không có";
+
+            document.getElementById("outPayment").innerHTML =
+                payment;
+
+            document.getElementById("outNote").innerHTML =
+                note === "" ? "Không có" : note;
+
+            document.getElementById("resultBox").style.display =
+                "block";
+        }
+
+        function LamLai() {
+            document.getElementById("error").innerHTML = "";
+
+            document.getElementById("resultBox").style.display =
+                "none";
+        }
+    </script>
+</body>
+
+</html>
+```

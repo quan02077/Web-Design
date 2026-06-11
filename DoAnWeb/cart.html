@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basau Sneakers - Home</title>
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!--bootstrap-->
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="stylesMain.css">
+    <link rel="stylesheet" href="header.css">
+</head>
+
+<body>
+    <div class="container-fluid p-0 d-flex flex-column min-vh-100">
+
+
+        <div id="main-header">
+            <div class="rowHeader bg-light py-1 border-bottom">
+                <div class="container-fluid px-4 d-flex justify-content-end align-items-center gap-4">
+                    <div class="tienich">
+                        <a href="admin.html" class="text-secondary text-decoration-none" id="QL_btn"><img
+                                src="hinhAnh/quanlyIcon.png" width="16" class="me-1 opacity-75">Quản lý sản phẩm</a>
+                    </div>
+                    <div class="tienich">
+                        <a href="cart.html" class="text-secondary text-decoration-none"><img src="hinhAnh/cartIcon.png"
+                                width="16" class="me-1 opacity-75">Giỏ hàng</a>
+                    </div>
+                    <div class="tienich">
+                        <a href="favourite.html" class="text-secondary text-decoration-none">♡ Yêu thích</a>
+                    </div>
+                    <div class="tienich">
+                        <a href="login.html" class="text-secondary text-decoration-none" id="userAccountLink">
+                            <img src="hinhAnh/userHomeIcon.png" id="userIconImg" width="16" class="me-1 opacity-75">
+                            <span id="userAccountText">Đăng nhập</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid rowMenu bg-white sticky-top shadow-sm py-3">
+                <div class="container d-flex align-items-center justify-content-between">
+
+                    <div class="logo d-flex justify-content-start" style="flex: 1;">
+                        <a href="homePage.html"><img src="hinhAnh/logo.jpg" alt="Logo" id="logoHome"
+                                style="height: 100px; width: 200px;"></a>
+                    </div>
+
+                    <nav class="menu d-none d-lg-flex justify-content-center mt-4" id="nav-menu" style="flex: 2;">
+
+                        <div class="dropdown position-static">
+                            <a href="catalog.html" class="text-dark text-decoration-none menu-link dropdown-toggle"
+                                data-bs-toggle="dropdown" aria-expanded="false">SẢN PHẨM</a>
+                            <div class="dropdown-menu mega-menu p-3 border-0 rounded-0">
+                                <div class="container image-grid text-center">
+                                    <a href="catalog_nam.html" class="dropdown-item text-decoration-none text-white">
+                                        <div class="mega-item"><img src="hinhAnh/forMen.png" class="img-fluid mb-2">
+                                            <p>CHO NAM</p>
+                                        </div>
+                                    </a>
+                                    <a href="catalog_nu.html" class="dropdown-item text-decoration-none text-white">
+                                        <div class="mega-item"><img src="hinhAnh/forWoman.png" class="img-fluid mb-2">
+                                            <p>CHO NỮ</p>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dropdown position-static">
+                            <a href="catalog_nam.html" class="text-dark text-decoration-none menu-link dropdown-toggle"
+                                data-bs-toggle="dropdown" aria-expanded="false">NAM</a>
+                            <div class="dropdown-menu mega-menu p-3 text-start border-0 rounded-0">
+                                <div class="container text-columns">
+                                    <div class="column">
+                                        <h3>NỔI BẬT</h3>
+                                        <a class="dropdown-item" href="catalog_bestseller.html">Best Seller</a>
+                                        <a class="dropdown-item" href="catalog_new.html">New Arrival</a>
+                                        <a class="dropdown-item" href="flashSale.html">Sale off</a>
+                                    </div>
+                                    <div class="column dashed-border">
+                                        <h3>GIÀY NAM</h3>
+                                        <p class="sub-heading">Dòng sản phẩm</p>
+                                        <a class="dropdown-item" href="catalog_sneakers.html">Sneakers</a>
+                                        <a class="dropdown-item" href="catalog_running.html">Giày chạy bộ</a>
+                                        <a class="dropdown-item" href="catalog_classic.html">Giày cổ điển</a>
+                                        <a class="dropdown-item" href="catalog_dep.html">Dép</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dropdown position-static">
+                            <a href="catalog_nu.html" class="text-dark text-decoration-none menu-link dropdown-toggle"
+                                data-bs-toggle="dropdown" aria-expanded="false">NỮ</a>
+                            <div class="dropdown-menu mega-menu p-3 text-start border-0 rounded-0">
+                                <div class="container text-columns">
+                                    <div class="column">
+                                        <h3>NỔI BẬT</h3>
+                                        <a class="dropdown-item" href="catalog_bestseller.html">Best Seller</a>
+                                        <a class="dropdown-item" href="catalog_new.html">New Arrival</a>
+                                        <a class="dropdown-item" href="flashSale.html">Sale off</a>
+                                    </div>
+                                    <div class="column dashed-border">
+                                        <h3>GIÀY NỮ</h3>
+                                        <p class="sub-heading">Dòng sản phẩm</p>
+                                        <a class="dropdown-item" href="catalog_sneakers.html">Sneakers</a>
+                                        <a class="dropdown-item" href="catalog_running.html">Giày chạy bộ</a>
+                                        <a class="dropdown-item" href="catalog_classic.html">Giày cổ điển</a>
+                                        <a class="dropdown-item" href="catalog_dep.html">Dép</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="flashSale.html" class="text-dark text-decoration-none menu-link">SALE
+                            OFF</a>
+                    </nav>
+
+                    <div class="searchBar d-none d-lg-flex mt-4" style="flex: 1; justify-content: flex-end;">
+                        <input type="text" class="form-control rounded-pill custom-search"
+                            placeholder="Tìm kiếm sản phẩm..." onkeypress="performSearch(event)">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container my-5">
+            <div class="row g-4">
+                <!-- Danh sách sản phẩm giỏ hàng -->
+                <div class="col-lg-8">
+                    <div class="bg-white shadow-sm rounded-4 p-4 p-md-5 h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-3">
+                            <h2 class="fw-bold m-0 oswald-font text-uppercase">Giỏ hàng của bạn</h2>
+                            <span class="badge bg-dark rounded-pill fs-6 px-3 py-2" id="cartCountBadge">3 Sản phẩm</span>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle border-0">
+                                <thead class="table-light text-secondary text-uppercase small fw-bold">
+                                    <tr>
+                                        <th scope="col" class="py-3 border-0 rounded-start-2">Sản phẩm</th>
+                                        <th scope="col" class="py-3 border-0">Đơn giá</th>
+                                        <th scope="col" class="py-3 border-0 text-center">Số lượng</th>
+                                        <th scope="col" class="py-3 border-0">Tổng</th>
+                                        <th scope="col" class="py-3 border-0 rounded-end-2 text-center">Xóa</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="border-top-0">
+                                    <!-- Item 1 -->
+                                    <tr>
+                                        <td class="py-4">
+                                            <div class="d-flex align-items-center gap-3">
+                                                <div class="bg-light rounded-3 p-2 d-flex align-items-center justify-content-center"
+                                                    style="width: 80px; height: 80px;">
+                                                    <img src="hinhAnh/giayNam/pega42.png" class="img-fluid"
+                                                        style="max-height: 100%; object-fit: contain;">
+                                                </div>
+                                                <div>
+                                                    <h6 class="fw-bold mb-1 text-dark">Nike Pegasus 42</h6>
+                                                    <span class="badge bg-secondary mb-1">Running</span>
+                                                    <div class="text-muted small">Size: 42 | Màu: Trắng</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="fw-semibold text-secondary">3.890.000₫</td>
+                                        <td class="text-center">
+                                            <div class="input-group input-group-sm mx-auto" style="width: 100px;">
+                                                <button class="btn btn-outline-secondary" type="button" onclick="changeCartQty(this, -1)">-</button>
+                                                <input type="text" class="form-control text-center fw-bold" value="1"
+                                                    readonly>
+                                                <button class="btn btn-outline-secondary" type="button" onclick="changeCartQty(this, 1)">+</button>
+                                            </div>
+                                        </td>
+                                        <td class="fw-bold text-danger">3.890.000₫</td>
+                                        <td class="text-center">
+                                            <button onclick="removeCartItem(this)"
+                                                class="btn btn-light btn-sm text-danger rounded-circle p-2 shadow-sm"
+                                                style="width: 35px; height: 35px;" title="Xóa">
+                                                ✖
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <!-- Item 2 -->
+                                    <tr>
+                                        <td class="py-4">
+                                            <div class="d-flex align-items-center gap-3">
+                                                <div class="bg-light rounded-3 p-2 d-flex align-items-center justify-content-center"
+                                                    style="width: 80px; height: 80px;">
+                                                    <img src="hinhAnh/giayNam/airMaxPlus.png" class="img-fluid"
+                                                        style="max-height: 100%; object-fit: contain;">
+                                                </div>
+                                                <div>
+                                                    <h6 class="fw-bold mb-1 text-dark">Nike Air Max Plus</h6>
+                                                    <span class="badge bg-secondary mb-1">Sneakers</span>
+                                                    <div class="text-muted small">Size: 41 | Màu: Đen</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="fw-semibold text-secondary">2.169.000₫</td>
+                                        <td class="text-center">
+                                            <div class="input-group input-group-sm mx-auto" style="width: 100px;">
+                                                <button class="btn btn-outline-secondary" type="button" onclick="changeCartQty(this, -1)">-</button>
+                                                <input type="text" class="form-control text-center fw-bold" value="1"
+                                                    readonly>
+                                                <button class="btn btn-outline-secondary" type="button" onclick="changeCartQty(this, 1)">+</button>
+                                            </div>
+                                        </td>
+                                        <td class="fw-bold text-danger">2.169.000₫</td>
+                                        <td class="text-center">
+                                            <button onclick="removeCartItem(this)"
+                                                class="btn btn-light btn-sm text-danger rounded-circle p-2 shadow-sm"
+                                                style="width: 35px; height: 35px;" title="Xóa">
+                                                ✖
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <!-- Item 3 -->
+                                    <tr>
+                                        <td class="py-4 border-0">
+                                            <div class="d-flex align-items-center gap-3">
+                                                <div class="bg-light rounded-3 p-2 d-flex align-items-center justify-content-center"
+                                                    style="width: 80px; height: 80px;">
+                                                    <img src="hinhAnh/giayNu/adi2-w.png" class="img-fluid"
+                                                        style="max-height: 100%; object-fit: contain;">
+                                                </div>
+                                                <div>
+                                                    <h6 class="fw-bold mb-1 text-dark">Adidas Superstar Women</h6>
+                                                    <span class="badge bg-secondary mb-1">Classic</span>
+                                                    <div class="text-muted small">Size: 38 | Màu: Trắng Đen</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td class="fw-semibold text-secondary border-0">2.600.000₫</td>
+                                        <td class="text-center border-0">
+                                            <div class="input-group input-group-sm mx-auto" style="width: 100px;">
+                                                <button class="btn btn-outline-secondary" type="button" onclick="changeCartQty(this, -1)">-</button>
+                                                <input type="text" class="form-control text-center fw-bold" value="1"
+                                                    readonly>
+                                                <button class="btn btn-outline-secondary" type="button" onclick="changeCartQty(this, 1)">+</button>
+                                            </div>
+                                        </td>
+                                        <td class="fw-bold text-danger border-0">2.600.000₫</td>
+                                        <td class="text-center border-0">
+                                            <button onclick="removeCartItem(this)"
+                                                class="btn btn-light btn-sm text-danger rounded-circle p-2 shadow-sm"
+                                                style="width: 35px; height: 35px;" title="Xóa">
+                                                ✖
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bảng tính tiền -->
+                <div class="col-lg-4">
+                    <div class="bg-dark text-white shadow-sm rounded-4 p-4 p-md-5 sticky-top" style="top: 100px;">
+                        <h4 class="fw-bold border-bottom border-secondary pb-3 mb-4 oswald-font text-uppercase">Tóm tắt
+                            đơn hàng</h4>
+
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-white-50" id="cartSubtotalLabel">Tạm tính (3 sản phẩm)</span>
+                            <span class="fw-bold" id="cartSubtotal">8.659.000₫</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span class="text-white-50">Phí giao hàng</span>
+                            <span class="fw-bold">Miễn phí</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-4">
+                            <span class="text-white-50">Giảm giá mã khuyến mãi</span>
+                            <span class="fw-bold text-warning" id="cartDiscount">- 500.000₫</span>
+                        </div>
+
+                        <div class="border-top border-secondary pt-3 mb-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fs-5 fw-bold text-uppercase">Tổng cộng</span>
+                                <span class="fs-3 fw-bold text-warning" id="cartTotal">8.159.000₫</span>
+                            </div>
+                            <small class="text-white-50 mt-1 d-block text-end">(Đã bao gồm VAT)</small>
+                        </div>
+
+                        <div class="input-group mb-4">
+                            <input type="text" class="form-control bg-light border-0" placeholder="Nhập mã giảm giá...">
+                            <button class="btn btn-warning fw-bold px-4" type="button">ÁP DỤNG</button>
+                        </div>
+
+                        <a href="checkout.html"
+                            class="btn btn-light btn-lg w-100 fw-bold rounded-pill text-uppercase">Tiến Hành Thanh
+                            Toán</a>
+                        <div class="text-center mt-3">
+                            <a href="homePage.html" class="text-white-50 text-decoration-none small hover-underline">←
+                                Tiếp tục mua sắm</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer container-fluid bg-secondary text-white py-4 mt-auto text-center">
+            <a href="homePage.html" class="footer-logo-link text-decoration-none">
+                <h1 class="oswald-font fw-bold mb-2 footer-logo-text">BASAU.</h1>
+            </a>
+            <p class="small mb-0" style="cursor: default; opacity: 0.8;">&copy; 2026 BASAU SNEAKERS. All rights
+                reserved.</p>
+        </div>
+    </div>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

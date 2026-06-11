@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý hệ thống - Basau Sneakers</title>
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+    <!--bootstrap-->
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!--css-->
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="bg-light" style="font-family: 'Josefin Sans', sans-serif;">
+    <div class="container my-5">
+        <div class="card shadow border-0 rounded-4 overflow-hidden">
+            <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center p-4">
+                <div>
+                    <h4 class="mb-1" style="font-family: 'Oswald', sans-serif; letter-spacing: 1px;">QUẢN LÝ SẢN PHẨM
+                    </h4>
+                    <p class="mb-0 text-white-50 small" id="adminUserLabel">Đang tải...</p>
+                </div>
+                <a href="homePage.html" class="btn btn-outline-light fw-bold">Về trang chủ</a>
+            </div>
+
+            <div class="bg-white border-bottom px-3 pt-3">
+                <ul class="nav nav-tabs border-0" id="adm-tabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-secondary fw-bold active adm-tab border-0 border-bottom border-3 border-dark rounded-0 px-4 py-3"
+                            id="adm-tab-add" onclick="switchAdminTab('add')">Thêm mới</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-secondary fw-bold adm-tab border-0 rounded-0 px-4 py-3"
+                            id="adm-tab-edit" onclick="switchAdminTab('edit')">Điều chỉnh</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-secondary fw-bold adm-tab border-0 rounded-0 px-4 py-3"
+                            id="adm-tab-delete" onclick="switchAdminTab('delete')">Xóa sản phẩm</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-secondary fw-bold adm-tab border-0 rounded-0 px-4 py-3"
+                            id="adm-tab-orders" onclick="switchAdminTab('orders')">Đơn hàng</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link text-secondary fw-bold adm-tab border-0 rounded-0 px-4 py-3"
+                            id="adm-tab-stats" onclick="switchAdminTab('stats')">Thống kê</button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card-body p-4 p-md-5">
+
+                <div class="adm-panel active" id="adm-panel-add">
+                    <h5 class="fw-bold border-bottom pb-2 mb-4">THÔNG TIN CƠ BẢN</h5>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Tên sản phẩm *</label>
+                            <input id="add_name" class="form-control form-control-lg bg-light border-0" type="text"
+                                placeholder="Vd: Nike Air Max 90">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Thương hiệu *</label>
+                            <select id="add_brand" class="form-select form-select-lg bg-light border-0">
+                                <option>Nike</option>
+                                <option>Adidas</option>
+                                <option>New Balance</option>
+                                <option>Onitsuka Tiger</option>
+                                <option>Puma</option>
+                                <option>Birkenstock</option>
+                                <option>Converse</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Loại giày *</label>
+                            <select id="add_category" class="form-select form-select-lg bg-light border-0">
+                                <option value="Sneakers">Sneakers</option>
+                                <option value="Running">Giày chạy bộ</option>
+                                <option value="Classic">Giày cổ điển</option>
+                                <option value="Dép">Dép</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Giới tính *</label>
+                            <select id="add_gender" class="form-select form-select-lg bg-light border-0">
+                                <option value="Nam">Nam</option>
+                                <option value="Nữ">Nữ</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Giá bán (₫) *</label>
+                            <input id="add_price" class="form-control form-control-lg bg-light border-0" type="number"
+                                placeholder="Vd: 2500000">
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label fw-bold text-secondary small text-uppercase">Đường dẫn ảnh
+                                *</label>
+                            <input id="add_img" class="form-control form-control-lg bg-light border-0" type="text"
+                                placeholder="hinhAnh/giayNam/anh.png">
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold border-bottom pb-2 mt-5 mb-4">NHÃN SẢN PHẨM (Radio)</h5>
+                    <div class="d-flex flex-wrap gap-4">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="add_badge" id="badge_none" value="" checked>
+                            <label class="form-check-label fw-bold" for="badge_none">Không có</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="add_badge" id="badge_new" value="new">
+                            <label class="form-check-label fw-bold text-success" for="badge_new">New Arrival</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="add_badge" id="badge_best" value="bestseller">
+                            <label class="form-check-label fw-bold text-warning" for="badge_best">Best Seller</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="add_badge" id="badge_sale" value="sale">
+                            <label class="form-check-label fw-bold text-danger" for="badge_sale">Sale Off</label>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold border-bottom pb-2 mt-5 mb-4">KÍCH CỠ BÁN RA (Checkbox)</h5>
+                    <div class="d-flex flex-wrap gap-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_35" value="35">
+                            <label class="form-check-label fw-bold" for="add_size_35">Size 35</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_36" value="36">
+                            <label class="form-check-label fw-bold" for="add_size_36">Size 36</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_37" value="37">
+                            <label class="form-check-label fw-bold" for="add_size_37">Size 37</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_38" value="38" checked>
+                            <label class="form-check-label fw-bold" for="add_size_38">Size 38</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_39" value="39" checked>
+                            <label class="form-check-label fw-bold" for="add_size_39">Size 39</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_40" value="40" checked>
+                            <label class="form-check-label fw-bold" for="add_size_40">Size 40</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_41" value="41" checked>
+                            <label class="form-check-label fw-bold" for="add_size_41">Size 41</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_42" value="42" checked>
+                            <label class="form-check-label fw-bold" for="add_size_42">Size 42</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="add_size_43" value="43">
+                            <label class="form-check-label fw-bold" for="add_size_43">Size 43</label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-dark w-100 py-3 mt-5 fw-bold fs-5 shadow" onclick="submitAddProduct()">＋ THÊM
+                        SẢN PHẨM</button>
+                </div>
+
+                <div class="adm-panel" id="adm-panel-edit">
+                    <h5 class="fw-bold border-bottom pb-2 mb-4">CHỌN SẢN PHẨM</h5>
+                    <div class="mb-4">
+                        <input id="editSearch" type="text"
+                            class="form-control form-control-lg bg-light border-0 shadow-sm"
+                            placeholder="Tìm kiếm sản phẩm..." oninput="filterAdminList('edit')">
+                    </div>
+                    <div class="adm-scroll-list overflow-auto border-0 shadow-sm rounded-4 p-3 bg-light mb-4"
+                        id="editList" style="max-height: 400px;"></div>
+
+                    <div id="editFormWrap" style="display:none;"
+                        class="p-4 p-md-5 border-0 rounded-4 bg-white shadow-sm mt-4">
+                        <h5 class="fw-bold mb-4 text-primary border-bottom pb-2">ĐIỀU CHỈNH THÔNG TIN</h5>
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-secondary small text-uppercase">Tên sản phẩm
+                                    *</label>
+                                <input id="edit_name" class="form-control form-control-lg bg-light border-0"
+                                    type="text">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-secondary small text-uppercase">Thương hiệu
+                                    *</label>
+                                <select id="edit_brand" class="form-select form-select-lg bg-light border-0">
+                                    <option>Nike</option>
+                                    <option>Adidas</option>
+                                    <option>New Balance</option>
+                                    <option>Onitsuka Tiger</option>
+                                    <option>Puma</option>
+                                    <option>Birkenstock</option>
+                                    <option>Converse</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-secondary small text-uppercase">Loại giày
+                                    *</label>
+                                <select id="edit_category" class="form-select form-select-lg bg-light border-0">
+                                    <option value="Sneakers">Sneakers</option>
+                                    <option value="Running">Giày chạy bộ</option>
+                                    <option value="Classic">Giày cổ điển</option>
+                                    <option value="Dép">Dép</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-secondary small text-uppercase">Giới tính
+                                    *</label>
+                                <select id="edit_gender" class="form-select form-select-lg bg-light border-0">
+                                    <option value="Nam">Nam</option>
+                                    <option value="Nữ">Nữ</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold text-secondary small text-uppercase">Giá bán (₫)
+                                    *</label>
+                                <input id="edit_price" class="form-control form-control-lg bg-light border-0"
+                                    type="number">
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold text-secondary small text-uppercase">Đường dẫn ảnh
+                                    *</label>
+                                <input id="edit_img" class="form-control form-control-lg bg-light border-0" type="text">
+                            </div>
+                        </div>
+
+                        <h6 class="fw-bold border-bottom pb-2 mt-5 mb-3">NHÃN SẢN PHẨM (Radio)</h6>
+                        <div class="d-flex flex-wrap gap-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="edit_badge" id="edit_badge_none" value="" checked>
+                                <label class="form-check-label fw-bold" for="edit_badge_none">Không có</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="edit_badge" id="edit_badge_new" value="new">
+                                <label class="form-check-label fw-bold text-success" for="edit_badge_new">New Arrival</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="edit_badge" id="edit_badge_best" value="bestseller">
+                                <label class="form-check-label fw-bold text-warning" for="edit_badge_best">Best Seller</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="edit_badge" id="edit_badge_sale" value="sale">
+                                <label class="form-check-label fw-bold text-danger" for="edit_badge_sale">Sale Off</label>
+                            </div>
+                        </div>
+
+                        <h6 class="fw-bold border-bottom pb-2 mt-5 mb-3">KÍCH CỠ BÁN RA (Checkbox)</h6>
+                        <div class="d-flex flex-wrap gap-3 mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_35" value="35">
+                                <label class="form-check-label fw-bold" for="edit_size_35">Size 35</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_36" value="36">
+                                <label class="form-check-label fw-bold" for="edit_size_36">Size 36</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_37" value="37">
+                                <label class="form-check-label fw-bold" for="edit_size_37">Size 37</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_38" value="38" checked>
+                                <label class="form-check-label fw-bold" for="edit_size_38">Size 38</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_39" value="39" checked>
+                                <label class="form-check-label fw-bold" for="edit_size_39">Size 39</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_40" value="40" checked>
+                                <label class="form-check-label fw-bold" for="edit_size_40">Size 40</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_41" value="41" checked>
+                                <label class="form-check-label fw-bold" for="edit_size_41">Size 41</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_42" value="42" checked>
+                                <label class="form-check-label fw-bold" for="edit_size_42">Size 42</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="edit_size_43" value="43">
+                                <label class="form-check-label fw-bold" for="edit_size_43">Size 43</label>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary w-100 py-3 mt-5 fw-bold fs-5 shadow"
+                            onclick="submitEditProduct()">LƯU THAY ĐỔI</button>
+                    </div>
+                </div>
+
+                <div class="adm-panel" id="adm-panel-delete">
+                    <h5 class="fw-bold border-bottom pb-2 mb-4 text-danger">CHỌN SẢN PHẨM ĐỂ XÓA</h5>
+                    <div class="mb-4">
+                        <input id="deleteSearch" type="text"
+                            class="form-control form-control-lg bg-light border-0 shadow-sm"
+                            placeholder="Tìm kiếm sản phẩm..." oninput="filterAdminList('delete')">
+                    </div>
+                    <div class="adm-scroll-list overflow-auto border-0 shadow-sm rounded-4 p-3 bg-light" id="deleteList"
+                        style="max-height: 500px;"></div>
+                </div>
+
+                <div class="adm-panel" id="adm-panel-orders">
+                    <h5 class="fw-bold border-bottom pb-2 mb-4">CẬP NHẬT ĐƠN HÀNG</h5>
+                    <table class="table table-hover align-middle bg-white shadow-sm rounded-4 overflow-hidden">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Mã ĐH</th>
+                                <th>Khách hàng</th>
+                                <th>Ngày đặt</th>
+                                <th>Tổng tiền</th>
+                                <th>Trạng thái</th>
+                                <th>Cập nhật</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#DH001</td>
+                                <td>Nguyễn Văn A</td>
+                                <td>01/06/2026</td>
+                                <td class="text-danger fw-bold">3.890.000₫</td>
+                                <td><span class="badge bg-warning text-dark order-status-badge">Chờ xử lý</span></td>
+                                <td>
+                                    <select class="form-select form-select-sm" onchange="updateOrderStatus(this)">
+                                        <option>Chờ xử lý</option>
+                                        <option>Đang giao</option>
+                                        <option>Hoàn thành</option>
+                                        <option>Đã hủy</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#DH002</td>
+                                <td>Trần Thị B</td>
+                                <td>02/06/2026</td>
+                                <td class="text-danger fw-bold">2.169.000₫</td>
+                                <td><span class="badge bg-primary order-status-badge">Đang giao</span></td>
+                                <td>
+                                    <select class="form-select form-select-sm" onchange="updateOrderStatus(this)">
+                                        <option>Chờ xử lý</option>
+                                        <option selected>Đang giao</option>
+                                        <option>Hoàn thành</option>
+                                        <option>Đã hủy</option>
+                                    </select>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="adm-panel" id="adm-panel-stats">
+                    <h5 class="fw-bold border-bottom pb-2 mb-4">THỐNG KÊ DOANH THU</h5>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-4">
+                                <h6>Doanh thu tháng này</h6>
+                                <h3 class="fw-bold">125.500.000₫</h3>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm rounded-4 bg-success text-white p-4">
+                                <h6>Đơn hàng hoàn thành</h6>
+                                <h3 class="fw-bold">42 đơn</h3>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card border-0 shadow-sm rounded-4 bg-warning text-dark p-4">
+                                <h6>Đang xử lý</h6>
+                                <h3 class="fw-bold">5 đơn</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

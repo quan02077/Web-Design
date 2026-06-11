@@ -1,0 +1,132 @@
+body {
+    font-family: 'Josefin Sans', sans-serif;
+    background-color: #fcfcfc;
+}
+
+/* dùng để chỉnh tiêu đề và thanh điều hướng */
+.breadcrumb-bar {
+    font-size: 16px;
+    color: #888;
+    padding: 15px 0;
+}
+
+.breadcrumb-bar a {
+    color: #888;
+    text-decoration: none;
+}
+
+.breadcrumb-bar a:hover {
+    color: #000;
+}
+
+.catalog-title {
+    font-family: "Oswald", sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.result-count {
+    font-size: 16px;
+    color: #888;
+}
+
+/* dùng để chỉnh các nút chọn hãng */
+.brand-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.brand-tab {
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.brand-tab.active,
+.brand-tab:hover {
+    background-color: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+/* dùng để chỉnh cột bộ lọc bên trái */
+.filter-sidebar {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.filter-group {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.filter-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.filter-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.filter-check input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.filter-check span {
+    font-size: 16px;
+}
+
+.clear-btn {
+    font-size: 14px;
+    color: red;
+    background: none;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* dùng để chỉnh nút sắp xếp và lưới sản phẩm */
+.sort-select {
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.footer-logo-text {
+    color: white;
+    font-size: 5rem;
+    letter-spacing: 2px;
+    transition: color 0.25s ease, transform 0.25s ease;
+    cursor: pointer;
+}
+
+.footer-logo-link:hover .footer-logo-text {
+    color: #ff416c;
+    transform: scale(1.04);
+}
+
